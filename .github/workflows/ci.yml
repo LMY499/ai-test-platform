@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # 单测与离线 eval 都不依赖真机 / 不联网 / 不装原生依赖（node:sqlite 是内置的），
+      # 所以这里不跑 npm install，直接用内置 test runner，几秒钟出结果。
+      - name: Unit tests (judge / parse / assert)
+        run: node --test
+
+      - name: Offline eval (门禁：误判通过必须为 0)
+        run: node eval/run.js
+
+  build-web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install web deps
+        working-directory: web
+        run: npm ci || npm install
+
+      - name: Build frontend
+        working-directory: web
+        run: npm run build

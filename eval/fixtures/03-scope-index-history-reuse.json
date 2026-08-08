@@ -1,0 +1,7 @@
+{
+  "kind": "assert",
+  "name": "同名控件复用：历史记录与当前输入同为 expression，用 index=-1 钉到最后一个才判对",
+  "xml": "<hierarchy><node text=\"1+1\" resource-id=\"com.calc:id/expression\" bounds=\"[0,0][400,60]\" class=\"android.widget.TextView\"/><node text=\"2\" resource-id=\"com.calc:id/expression\" bounds=\"[0,60][400,120]\" class=\"android.widget.TextView\"/><node text=\"9\" resource-id=\"com.calc:id/expression\" bounds=\"[0,120][400,180]\" class=\"android.widget.TextView\"/></hierarchy>",
+  "check": { "ref": 3, "equals": "9", "index": -1 },
+  "expect": { "ok": true }
+}

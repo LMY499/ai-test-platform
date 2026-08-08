@@ -1,0 +1,8 @@
+{
+  "kind": "judge",
+  "name": "缺陷②：视觉校验因未配置模型被跳过 —— 不能算作真实校验，判 fail",
+  "acceptance": ["首页布局展示正常"],
+  "verifications": [{ "index": 0, "ok": true, "kind": "visual_skipped", "detail": "未配置视觉模型，跳过" }],
+  "modelVerdict": "pass",
+  "expect": { "verdict": "fail" }
+}

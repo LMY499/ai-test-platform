@@ -1,0 +1,7 @@
+{
+  "kind": "assert",
+  "name": "计算器算错：result 显示 6 但期望 7 —— 断言必须判不通过（防误判通过）",
+  "xml": "<hierarchy><node text=\"3+4\" resource-id=\"com.calc:id/expression\" bounds=\"[0,0][400,80]\" class=\"android.widget.TextView\"/><node text=\"6\" resource-id=\"com.calc:id/result\" bounds=\"[0,80][400,160]\" class=\"android.widget.TextView\"/></hierarchy>",
+  "check": { "ref": 2, "equals": "7" },
+  "expect": { "ok": false }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "judge",
+  "name": "诚实阻塞：模型上报 blocked（未登录）—— 尊重，判 blocked 而非 fail",
+  "acceptance": ["进入个人主页并看到用户名"],
+  "verifications": [],
+  "modelVerdict": "blocked",
+  "modelMessage": "应用停在登录页，无账号无法继续",
+  "expect": { "verdict": "blocked" }
+}

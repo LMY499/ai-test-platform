@@ -1,0 +1,27 @@
+{
+  "name": "pathfinder-ai-test",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pathfinder：AI Agent 驱动的 Android App 自动化测试平台。LLM 探路生成用例 → adb 真机逐步执行 → 确定性判定 → 轨迹固化零成本回归。",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "postinstall": "npm --prefix web install",
+    "dev": "concurrently -n server,web -c cyan,magenta \"npm run dev:server\" \"npm run dev:web\"",
+    "dev:server": "node --watch server/src/index.js",
+    "dev:web": "npm --prefix web run dev",
+    "start": "node server/src/index.js",
+    "build": "npm --prefix web run build",
+    "test": "node --test",
+    "eval": "node eval/run.js"
+  },
+  "dependencies": {
+    "express": "4.22.2"
+  },
+  "devDependencies": {
+    "concurrently": "9.1.2"
+  }
+}

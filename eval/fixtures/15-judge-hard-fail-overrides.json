@@ -1,0 +1,9 @@
+{
+  "kind": "judge",
+  "name": "执行期硬失败：某条断言真的没过，模型却仍报 pass —— 硬失败优先，判 fail",
+  "acceptance": ["结果区显示 7"],
+  "verifications": [{ "index": 0, "ok": false, "kind": "text", "detail": "result 实际显示 6" }],
+  "modelVerdict": "pass",
+  "modelMessage": "应该没问题",
+  "expect": { "verdict": "fail" }
+}

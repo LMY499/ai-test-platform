@@ -1,0 +1,7 @@
+{
+  "kind": "assert",
+  "name": "计算器结果=7：范围钉到 result 控件(ref=2)时精确等值通过",
+  "xml": "<hierarchy><node text=\"3+4\" resource-id=\"com.calc:id/expression\" bounds=\"[0,0][400,80]\" class=\"android.widget.TextView\"/><node text=\"7\" resource-id=\"com.calc:id/result\" bounds=\"[0,80][400,160]\" class=\"android.widget.TextView\"/><node text=\"=\" resource-id=\"com.calc:id/eq\" clickable=\"true\" bounds=\"[300,600][400,700]\" class=\"android.widget.Button\"/></hierarchy>",
+  "check": { "ref": 2, "equals": "7" },
+  "expect": { "ok": true }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "judge",
+  "name": "缺陷①：模型自称通过但没有任何真实校验 —— 必须判 fail",
+  "acceptance": ["结果区显示 7"],
+  "verifications": [],
+  "modelVerdict": "pass",
+  "modelMessage": "我已经算完了，结果是对的",
+  "expect": { "verdict": "fail" }
+}

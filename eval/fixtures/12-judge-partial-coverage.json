@@ -1,0 +1,8 @@
+{
+  "kind": "judge",
+  "name": "缺陷③：两条验收标准只证了一条 —— 不能整体判通过",
+  "acceptance": ["结果区显示 7", "历史记录里出现这条算式"],
+  "verifications": [{ "index": 0, "ok": true, "kind": "text", "detail": "result=7" }],
+  "modelVerdict": "pass",
+  "expect": { "verdict": "fail" }
+}
